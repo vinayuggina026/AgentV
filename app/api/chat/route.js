@@ -1,5 +1,5 @@
 /**
- * AgentX — Secure Gemini Proxy
+ * AgentV — Secure Gemini Proxy
  * 
  * This API route keeps the Gemini API key hidden on the server.
  * The frontend calls POST /api/chat instead of calling Google directly.

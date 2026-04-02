@@ -3,7 +3,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import config from "../agent.config";
 
 /* ═══════════════════════════════════════════════
-   AgentX — Main Application Component
+   AgentV — Main Application Component
    All customization lives in agent.config.js
    ═══════════════════════════════════════════════ */
 
